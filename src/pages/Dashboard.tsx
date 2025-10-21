@@ -56,7 +56,7 @@ const Dashboard = () => {
                 <p className="text-sm text-muted-foreground">Financial Intelligence Platform</p>
               </div>
             </div>
-            <a href="http://localhost:3000">
+            <a href="https://dashbaord-landing.vercel.app/">
               <Button variant="outline" size="sm">← Back</Button>
             </a>
           </div>
